@@ -1,0 +1,25 @@
+{
+  "name": "hachure",
+  "version": "1.0.0",
+  "description": "Generates hand-drawn looking maps of invented countries, from erosion up, and exports them as vector SVG.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "hachure": "bin/hachure.mjs"
+  },
+  "scripts": {
+    "dev": "vite --port 5231",
+    "build": "vite build",
+    "preview": "vite preview --port 5237",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "test:browser": "playwright test",
+    "shots": "node scripts/shots.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vite": "^7.0.0"
+  }
+}
